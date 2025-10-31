@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Custom styles */
+@layer base {
+  * {
+    @apply box-border;
+  }
+  
+  body {
+    @apply m-0 p-0 antialiased;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-lg 
+           hover:shadow-lg hover:shadow-cyan-500/50 transition-all duration-300 
+           transform hover:-translate-y-1;
+  }
+  
+  .font-cursive {
+    font-family: "Neonderthaw", cursive;
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  .font-script {
+    font-family: "Great Vibes", cursive;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 0.1em;
+  }
+
+  .font-playwrite {
+    font-family: "Playwrite AU NSW", cursive;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+  }
+
+  /* Scrolling animation for tech logos */
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-scroll {
+    animation: scroll 30s linear infinite;
+  }
+}

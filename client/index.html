@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Suseendiran - Full Stack Developer Portfolio</title>
+    <meta name="title" content="Suseendiran - Full Stack Developer Portfolio" />
+    <meta name="description" content="Passionate Full Stack Developer showcasing projects, skills, and experience in modern web technologies including React, Node.js, and more." />
+    <meta name="keywords" content="Suseendiran, Full Stack Developer, React, Node.js, JavaScript, TypeScript, Portfolio, Web Developer" />
+    <meta name="author" content="Suseendiran" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://suseendiran-dev.vercel.app/" />
+    <meta property="og:title" content="Suseendiran - Full Stack Developer Portfolio" />
+    <meta property="og:description" content="Passionate Full Stack Developer showcasing projects, skills, and experience in modern web technologies including React, Node.js, and more." />
+    <meta property="og:image" content="/portfolio-preview.jpg" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://suseendiran-dev.vercel.app/" />
+    <meta property="twitter:title" content="Suseendiran - Full Stack Developer Portfolio" />
+    <meta property="twitter:description" content="Passionate Full Stack Developer showcasing projects, skills, and experience in modern web technologies including React, Node.js, and more." />
+    <meta property="twitter:image" content="/portfolio-preview.jpg" />
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1f2937" />
+    <link rel="canonical" href="https://suseendiran-dev.vercel.app/" />
+    
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Google Fonts - Inter for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Neonderthaw&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+NSW:wght@100..400&display=swap" rel="stylesheet" />
+    
+    <!-- Initial body background to prevent white flash -->
+    <style>
+      body {
+        background: #162134;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Suseendiran",
+      "jobTitle": "Full Stack Developer",
+      "url": "https://suseendiran-dev.vercel.app/",
+      "sameAs": [
+        "https://github.com/Suseendiran001",
+        "https://linkedin.com/in/suseendiran"
+      ],
+      "knowsAbout": ["React", "Node.js", "JavaScript", "Full Stack Development", "Web Development"]
+    }
+    </script>
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" style="
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(15, 23, 42, 0.2);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      font-family: 'Inter', sans-serif;
+      color: #f9fafb;
+    ">
+      <div style="text-align: center; width: 100%; max-width: 400px; padding: 0 20px;">
+        <div style="position: relative; display: flex; align-items: center; justify-content: center; margin-bottom: 30px;">
+          <svg width="120" height="120" viewBox="0 0 120 120" style="
+            transform: rotate(-90deg);
+            width: min(120px, 25vw);
+            height: min(120px, 25vw);
+            max-width: 120px;
+            max-height: 120px;
+          ">
+            <!-- Background circle -->
+            <circle
+              cx="60"
+              cy="60"
+              r="50"
+              fill="none"
+              stroke="rgba(55, 65, 81, 0.3)"
+              stroke-width="8"
+            />
+            <!-- Progress circle -->
+            <circle
+              cx="60"
+              cy="60"
+              r="50"
+              fill="none"
+              stroke="url(#gradient)"
+              stroke-width="8"
+              stroke-linecap="round"
+              style="
+                stroke-dasharray: 314;
+                stroke-dashoffset: 314;
+                animation: circularProgress 1s ease-in-out forwards;
+              "
+            />
+            <defs>
+              <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+                <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <!-- Center percentage text -->
+          <div style="
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: clamp(14px, 4vw, 16px);
+            font-weight: 600;
+            color: #f9fafb;
+            text-shadow: 0 0 10px rgba(96, 165, 250, 0.5);
+            pointer-events: none;
+          " id="progress-text">0%</div>
+        </div>
+        <p style="
+          font-size: clamp(16px, 5vw, 18px);
+          font-weight: 500;
+          animation: pulse 1.5s ease-in-out infinite;
+          color: #ffffff;
+          text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+          margin: 0;
+        ">Loading Portfolio...</p>
+      </div>
+    </div>
+    
+    <style>
+      @keyframes circularProgress {
+        0% { stroke-dashoffset: 314; }
+        100% { stroke-dashoffset: 0; }
+      }
+      
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.7; transform: scale(1.05); }
+      }
+      
+      /* Hide loading screen when app loads */
+      .app-loaded #loading-screen {
+        opacity: 0;
+        filter: blur(8px);
+        transform: scale(1.1);
+        pointer-events: none;
+        transition: all 0.8s ease-out;
+      }
+      
+      /* Smooth font rendering */
+      * {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      
+      /* Ensure Inter font is used as fallback */
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+      }
+    </style>
+    
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    
+    <!-- Remove loading screen after app loads -->
+    <script>
+      // Animate percentage counter
+      const progressText = document.getElementById('progress-text');
+      let count = 0;
+      const counter = setInterval(() => {
+        count++;
+        progressText.textContent = count + '%';
+        if (count >= 100) {
+          clearInterval(counter);
+        }
+      }, 10); // 1000ms / 100 = 10ms per step
+      
+      window.addEventListener('load', function() {
+        setTimeout(function() {
+          document.body.classList.add('app-loaded');
+          setTimeout(function() {
+            const loadingScreen = document.getElementById('loading-screen');
+            if (loadingScreen) {
+              loadingScreen.remove();
+            }
+          }, 500);
+        }, 1200); // Increased to 1.2s to ensure progress completes
+      });
+    </script>
+  </body>
+</html>
