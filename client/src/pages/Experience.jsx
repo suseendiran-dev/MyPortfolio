@@ -16,7 +16,7 @@ export default function Experience({ onGetInTouch }) {
       technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "JavaScript", "Git", "JWT Authentication"],
       responsibilities: [
         "Developed scalable full-stack web applications using MERN stack with focus on responsive design and user experience",
-        "Built Employee Management System (EMS) automating HR workflows including employee onboarding, document verification, and role-based access control",
+        "Built an Employee Management System (EMS) automating HR workflows including employee onboarding, document verification, and role-based access control",
         "Created static websites and product showcase platform with interactive demos and cross-device responsive design"
       ],
       achievements: [
@@ -27,7 +27,7 @@ export default function Experience({ onGetInTouch }) {
     {
       id: 2,
       company: "SHIASH INFO SOLUTIONS",
-      role: "Full Stack Developer Intern",
+      role: "Python Full Stack Intern",
       period: "December 2024 – February 2025",
       duration: "3 months",
       location: "Chennai, Tamil Nadu",

@@ -15,7 +15,7 @@ export default function Skills() {
         { name: 'JavaScript', level: 'Advanced', color: 'from-green-500 to-green-600' },
         { name: 'HTML5', level: 'Advanced', color: 'from-green-500 to-green-600' },
         { name: 'CSS3', level: 'Advanced', color: 'from-green-500 to-green-600' },
-        { name: 'Tailwind CSS', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' }
+        { name: 'Tailwind CSS', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600', percentage: 80 }
       ]
     },
     {
@@ -23,9 +23,9 @@ export default function Skills() {
       title: 'Backend Development',
       icon: <Terminal size={24} />,
       skills: [
-        { name: 'Node.js', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' },
-        { name: 'Express.js', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' },
-        { name: 'Python', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' },
+        { name: 'Node.js', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600', percentage: 80 },
+        { name: 'Express.js', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600', percentage: 80 },
+        { name: 'Python', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600', percentage: 80 },
         { name: 'Django', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' }
       ]
     },
@@ -34,8 +34,8 @@ export default function Skills() {
       title: 'Database and Tools',
       icon: <Database size={24} />,
       skills: [
-        { name: 'MongoDB', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' },
-        { name: 'MySQL', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' },
+        { name: 'MongoDB', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600', percentage: 80 },
+        { name: 'MySQL', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600', percentage: 80 },
         { name: 'Git & GitHub', level: 'Advanced', color: 'from-green-500 to-green-600' },
         { name: 'VS Code', level: 'Advanced', color: 'from-green-500 to-green-600' }
       ]
@@ -45,10 +45,10 @@ export default function Skills() {
       title: 'Deployment and Testing',
       icon: <Zap size={24} />,
       skills: [
-        { name: 'Vercel', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' },
-        { name: 'Render', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' },
+        { name: 'Vercel', level: 'Advanced', color: 'from-green-500 to-green-600' },
+        { name: 'Render', level: 'Advanced', color: 'from-green-500 to-green-600' },
         { name: 'Postman', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' },
-        { name: 'JWT Auth', level: 'Beginner', color: 'from-red-500 to-red-600' }
+        { name: 'JWT Auth', level: 'Intermediate', color: 'from-yellow-500 to-yellow-600' }
       ]
     }
   ];
@@ -471,8 +471,10 @@ export default function Skills() {
                               }
                               strokeWidth="2.5"
                               strokeDasharray={`${
+                                skill.percentage || (
                                 skill.level === 'Advanced' ? 90 :
                                 skill.level === 'Intermediate' ? 70 : 50
+                              )
                               }, 100`}
                               className="transition-all duration-1000 ease-out drop-shadow-sm"
                               strokeLinecap="round"
@@ -502,7 +504,7 @@ export default function Skills() {
                                 skill.level === 'Advanced' ? 'text-green-400' :
                                 skill.level === 'Intermediate' ? 'text-yellow-400' : 'text-red-400'
                               }`}>
-                                {skill.level === 'Advanced' ? '90' : skill.level === 'Intermediate' ? '70' : '50'}
+                                {skill.percentage || (skill.level === 'Advanced' ? 90 : skill.level === 'Intermediate' ? 70 : 50)}
                               </span>
                               {/* Percentage symbol */}
                               <span className={`text-xs sm:text-sm lg:text-base font-bold leading-none ${
